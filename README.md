@@ -6,6 +6,16 @@ I work on open problems in algebraic complexity and tensor methods, with a curre
 
 → [naslund-crossing-problem](https://github.com/EvanHGreen23/naslund-crossing-problem)
 
+### Current project
+**Naslund’s crossing problem** — determining the R-rank (and border R-rank) of the swap tensor when only the two partitions 12|34 and 13|24 are allowed.
+
+- Exact small values (e.g. P(5) = 11 in characteristic 0)
+- Uniform lower bounds on the border crossing rank (≥ 2N − 2)
+- Rank trade-off curves, constructions, and barriers showing the limits of certain methods
+- Open questions: whether the rank is superlinear, and the remaining 8-vs-9 question for the border rank at N = 5
+
+All papers, DOIs, and notes are collected in the repository above. Related formalization efforts are tracked on the Google DeepMind formal-conjectures repository.
+
 ### Research interests
 - Tensor rank and border rank under restricted partitions
 - Non-commutative circuit lower bounds via tensor methods
